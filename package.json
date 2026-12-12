@@ -21,7 +21,7 @@
 		"@tanstack/react-router": "1.171.0",
 		"@tanstack/react-router-devtools": "^1.167.5",
 		"@tanstack/react-start": "1.170.1",
-		"@unocss/reset": "66.13.1",
+		"@unocss/reset": "66.14.0",
 		"clsx": "^2.1.1",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1"
