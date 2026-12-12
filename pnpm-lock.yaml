@@ -247,8 +247,8 @@ importers:
         specifier: 66.14.0
         version: 66.14.0(eslint@10.16.0(jiti@2.7.0))(typescript@7.0.2)
       '@unocss/preset-attributify':
-        specifier: 66.13.1
-        version: 66.13.1
+        specifier: 66.14.0
+        version: 66.14.0
       '@vitest/ui':
         specifier: ^5.1.2
         version: 5.1.2(vitest@5.1.2)
@@ -1730,9 +1730,6 @@ packages:
   '@unocss/core@66.13.0':
     resolution: {integrity: sha512-RacGWqjZj8kEN5mtFFbEcaqtpvSkSBMrzqAIaIx0BAtkAA7GHUlw25fSXbx6jxuknnZk2Pe/s+B/dbBAgmD+Gg==}
 
-  '@unocss/core@66.13.1':
-    resolution: {integrity: sha512-NhlpK9JeX/pJo+MXQ2bSnghE8n2kZnm8Y/suNCoo7RNdJpXA7NALYjH/b+TwLzfR6oHtBZGem3iu4+KZi022PA==}
-
   '@unocss/core@66.14.0':
     resolution: {integrity: sha512-Lz0Th62QoE3GXBpiMQ2j4IibHFA+OIFkVkiuib4PXCQ2koYjspNXANYEBoCBgSHj321TTn41dd51ck3MwLPMaA==}
 
@@ -1758,8 +1755,8 @@ packages:
   '@unocss/preset-attributify@66.13.0':
     resolution: {integrity: sha512-hIKrXUBple0Vrm68Z85r3WCjowfZ+OBtAgymDG4N7YBH96TH0QwqI3v3JsKGwcE5XTxjbtjFvUxUo0VbWmRfNw==}
 
-  '@unocss/preset-attributify@66.13.1':
-    resolution: {integrity: sha512-jC2gURcXJbccynv817Y0XsJRlYEL04ou0YWBQJDUSj1bnUqKPZBqTknuKYFXkhn6iL8TcW8sWKNLabpdnqLosQ==}
+  '@unocss/preset-attributify@66.14.0':
+    resolution: {integrity: sha512-7S9CwxOCLjyOSaeyfAN7SOlZT4HRIVWXlAa/VeaOLGSzagvQTxq5Tah4l2y/2C+/VzLesW+9gUIOcb1WJet2EA==}
 
   '@unocss/preset-icons@66.13.0':
     resolution: {integrity: sha512-R6IYuNkBvStHyoSGHw/srAW44evovrm4sKnN5awlZDEfY50wSR72L8ECA5nKHwYrBqsjqz3kvDAA+BRvSQgq4w==}
@@ -5247,11 +5244,6 @@ snapshots:
       magic-string: 1.4.5
       unconfig: 7.5.0
 
-  '@unocss/core@66.13.1':
-    dependencies:
-      magic-string: 1.4.5
-      unconfig: 7.5.0
-
   '@unocss/core@66.14.0':
     dependencies:
       magic-string: 1.4.5
@@ -5301,9 +5293,9 @@ snapshots:
     dependencies:
       '@unocss/core': 66.13.0
 
-  '@unocss/preset-attributify@66.13.1':
+  '@unocss/preset-attributify@66.14.0':
     dependencies:
-      '@unocss/core': 66.13.1
+      '@unocss/core': 66.14.0
 
   '@unocss/preset-icons@66.13.0':
     dependencies:
