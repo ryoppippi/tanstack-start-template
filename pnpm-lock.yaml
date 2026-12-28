@@ -247,8 +247,8 @@ importers:
         specifier: 66.15.0
         version: 66.15.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2)
       '@unocss/preset-attributify':
-        specifier: 66.14.0
-        version: 66.14.0
+        specifier: 66.15.0
+        version: 66.15.0
       '@vitest/ui':
         specifier: ^5.1.2
         version: 5.1.2(vitest@5.1.2)
@@ -1801,6 +1801,9 @@ packages:
 
   '@unocss/preset-attributify@66.14.0':
     resolution: {integrity: sha512-7S9CwxOCLjyOSaeyfAN7SOlZT4HRIVWXlAa/VeaOLGSzagvQTxq5Tah4l2y/2C+/VzLesW+9gUIOcb1WJet2EA==}
+
+  '@unocss/preset-attributify@66.15.0':
+    resolution: {integrity: sha512-82Kw3TEoXUrjc7JzzNP5fDWxFzzbT/T3VHyKwjGtCDD3xQ168U7uVc8IZf9R1ts3x8QhDrtfT2RSeeJ6iYc9mQ==}
 
   '@unocss/preset-icons@66.14.0':
     resolution: {integrity: sha512-/1ipLgV1tOuD40Um4ValP36A0Rk45GlIeGrE35w50kf2O4thWEVH+daUkZ/JHuxEVoBuzV9Wmg32X7GMZNruWw==}
@@ -5409,6 +5412,10 @@ snapshots:
   '@unocss/preset-attributify@66.14.0':
     dependencies:
       '@unocss/core': 66.14.0
+
+  '@unocss/preset-attributify@66.15.0':
+    dependencies:
+      '@unocss/core': 66.15.0
 
   '@unocss/preset-icons@66.14.0':
     dependencies:
